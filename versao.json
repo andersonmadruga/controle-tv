@@ -1,7 +1,7 @@
 {
-  "code": 9,
-  "name": "1.8",
-  "notes": "Consultas à TV mais confiáveis. O botão + encontra os apps mais conhecidos. Novo caminho para abrir o navegador.",
-  "file": "ControleTV-1.8.apk",
-  "sha256": "bbf6ec72bb8c11d553324a55ab567e224023df1bfe5029a9c32ca9603580ba16"
+  "code": 10,
+  "name": "1.9",
+  "notes": "Novo botão Canais, que sai do app e volta à TV. No JW.ORG, o app digita o endereço quando você seleciona a barra do navegador.",
+  "file": "ControleTV-1.9.apk",
+  "sha256": "39d24492805ccb9a56f0bbedf0b7793c87c7e8724d7068d957e3e4280f1da4ad"
 }
