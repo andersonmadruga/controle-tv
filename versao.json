@@ -1,7 +1,7 @@
 {
-  "code": 7,
-  "name": "1.6",
-  "notes": "Corrige o aviso de TV desligada ao abrir apps e a demora para ligar. Infravermelho agora sai na hora. Novo item Diagnóstico em Configurar.",
-  "file": "ControleTV-1.6.apk",
-  "sha256": "25834583db4f6db52819f75045fdfe98500475ac6ef2d1f8781149af14822c2a"
+  "code": 8,
+  "name": "1.7",
+  "notes": "Os atalhos abrem os apps sem depender do estado informado pela TV. O app procura atualização sempre que é aberto.",
+  "file": "ControleTV-1.7.apk",
+  "sha256": "f37fbcfee02777cc20a63cd7374665de9d819e64909645bd060fc674b0f48962"
 }
