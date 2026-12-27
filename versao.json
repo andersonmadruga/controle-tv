@@ -1,7 +1,7 @@
 {
-  "code": 10,
-  "name": "1.9",
-  "notes": "Novo botão Canais, que sai do app e volta à TV. No JW.ORG, o app digita o endereço quando você seleciona a barra do navegador.",
-  "file": "ControleTV-1.9.apk",
-  "sha256": "39d24492805ccb9a56f0bbedf0b7793c87c7e8724d7068d957e3e4280f1da4ad"
+  "code": 11,
+  "name": "1.10",
+  "notes": "No navegador da TV, as setas movem o ponteiro por infravermelho. O botão + encontra mais apps e deixa adicionar os que a TV não confirmar.",
+  "file": "ControleTV-1.10.apk",
+  "sha256": "9c3c777890897f5f4f327aafd3cfe7d8e6ca05689609cae8916601a3bac5afc0"
 }
