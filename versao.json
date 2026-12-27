@@ -1,7 +1,7 @@
 {
-  "code": 5,
-  "name": "1.4",
-  "notes": "Novo item Colabore com o desenvolvedor, em Configurar. O app continua sem anúncios.",
-  "file": "ControleTV-1.4.apk",
-  "sha256": "bf9887ab91e7bfc35a19204fe094808b27fdc0ade419fd14b8febb798ba7a8ea"
+  "code": 6,
+  "name": "1.5",
+  "notes": "Novo tour que explica as funções passo a passo. Para rever: Configurar > Tour.",
+  "file": "ControleTV-1.5.apk",
+  "sha256": "ed97b1889541010f17bf0e9202e2fefe2c4d088f2636b5633d4b0b1a1d2c57fe"
 }
