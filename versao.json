@@ -1,7 +1,7 @@
 {
-  "code": 6,
-  "name": "1.5",
-  "notes": "Novo tour que explica as funções passo a passo. Para rever: Configurar > Tour.",
-  "file": "ControleTV-1.5.apk",
-  "sha256": "ed97b1889541010f17bf0e9202e2fefe2c4d088f2636b5633d4b0b1a1d2c57fe"
+  "code": 7,
+  "name": "1.6",
+  "notes": "Corrige o aviso de TV desligada ao abrir apps e a demora para ligar. Infravermelho agora sai na hora. Novo item Diagnóstico em Configurar.",
+  "file": "ControleTV-1.6.apk",
+  "sha256": "25834583db4f6db52819f75045fdfe98500475ac6ef2d1f8781149af14822c2a"
 }
