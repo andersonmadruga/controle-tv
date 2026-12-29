@@ -1,7 +1,7 @@
 {
-  "code": 15,
-  "name": "1.14",
-  "notes": "Corrige a janela de permissão que aparecia várias vezes na TV: agora abre uma só, e a permissão fica guardada.",
-  "file": "ControleTV-1.14.apk",
-  "sha256": "f2de9cc50739330d6cc44f9b6bb214f90928aa2117c595c5f7419599a85045cb"
+  "code": 16,
+  "name": "1.15",
+  "notes": "Volume exato, modo noite com limite de som, rotinas em um toque e vídeos do YouTube abrindo direto no app da TV.",
+  "file": "ControleTV-1.15.apk",
+  "sha256": "ae3da166aeafeac5b4ac85f2af2c665f32b3bd19b1d6ea12545226ca5ec6bcaa"
 }
