@@ -1,7 +1,7 @@
 {
-  "code": 12,
-  "name": "1.11",
-  "notes": "Atalho Web: segure para escolher o site e o nome. Novo botão Buscar no YouTube.",
-  "file": "ControleTV-1.11.apk",
-  "sha256": "6a8def1652a09fe35337597f430e296a996a0c97e4fbb987ef7a5586dcbf6976"
+  "code": 13,
+  "name": "1.12",
+  "notes": "Acesso por IA (opcional): em Configurar, item 8, crie um link e cole como conector em uma IA que aceite MCP, como o Claude, para ela usar o controle.",
+  "file": "ControleTV-1.12.apk",
+  "sha256": "dc04bbf66e9c4106da071b2dc60b84cbd0964ad57856031d3834ae067a7255b1"
 }
