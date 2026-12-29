@@ -1,7 +1,7 @@
 {
-  "code": 16,
-  "name": "1.15-ia",
-  "notes": "Volume exato, modo noite com limite de som, rotinas em um toque e vídeos do YouTube abrindo direto no app da TV. Cada IA tem o próprio acesso, com histórico do que pediu.",
-  "file": "ControleTV-1.15-ia.apk",
-  "sha256": "15df3ee1257464212d5c1e5da98c78d35e5e331d88b3857158ed337b369f2e56"
+  "code": 17,
+  "name": "1.16-ia",
+  "notes": "A IA descobre mais rápido o que está na tela, sem sobrecarregar a TV.",
+  "file": "ControleTV-1.16-ia.apk",
+  "sha256": "cdcb560cba8dd499979516aa42df39c0482dcadbe0925344c2f74e3e87d8d626"
 }
