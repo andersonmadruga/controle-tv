@@ -1,7 +1,7 @@
 {
-  "code": 19,
-  "name": "1.18",
-  "notes": "Nova tela Programação: títulos para ver, separados por app, e agenda com canal, app ou rotina na hora marcada.",
-  "file": "ControleTV-1.18.apk",
-  "sha256": "18e645db705de7ff6d121dec2c06f2ab80902a8a8d56a3370587ac12d312ec66"
+  "code": 20,
+  "name": "1.19",
+  "notes": "Programação agora por coleções, aplicativo ou estado: maratonas na ordem certa, com progresso e botão Abrir o próximo. Sua lista atual é mantida.",
+  "file": "ControleTV-1.19.apk",
+  "sha256": "ae257c34c5cd7fa67879298639ab737a0f1bfcce005e3e3ae08b883b15539f29"
 }

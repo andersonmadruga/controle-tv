@@ -1,7 +1,7 @@
 {
-  "code": 19,
-  "name": "1.18-ia",
-  "notes": "Nova tela Programação: títulos para ver, separados por app, e agenda com canal, app ou rotina na hora marcada. As IAs podem montar as listas, e o acesso por IA dorme sozinho para poupar o celular.",
-  "file": "ControleTV-1.18-ia.apk",
-  "sha256": "e8954ea75a566babf5e02fec5adfa4cf39fb82d80ea3cedee148e8e9a163d6e5"
+  "code": 20,
+  "name": "1.19-ia",
+  "notes": "Programação agora por coleções, aplicativo ou estado: maratonas na ordem certa, com progresso e botão Abrir o próximo. Sua lista atual é mantida. As IAs também montam coleções e sabem onde você parou.",
+  "file": "ControleTV-1.19-ia.apk",
+  "sha256": "4671b3e5e360c98e5fef042fb2c2cf0572ff0c2f68c9ad6261d8bc6b20f4ad5f"
 }
