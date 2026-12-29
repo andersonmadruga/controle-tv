@@ -1,7 +1,7 @@
 {
-  "code": 22,
-  "name": "1.21-ia",
-  "notes": "Lista da família, com visto só para você ou para todos. Pergunta se terminou de ver, maratona na agenda, duração dos títulos, cópia das listas em arquivo e notas da versão. As IAs também consultam as notas.",
-  "file": "ControleTV-1.21-ia.apk",
-  "sha256": "3a0b1bc53ded3ad0609c1d92a7bdf310544d761705bd7f9d6621b07d704c544e"
+  "code": 23,
+  "name": "1.22-ia",
+  "notes": "As IAs podem compartilhar suas coleções com a família: peça, e elas devolvem o link para enviar.",
+  "file": "ControleTV-1.22-ia.apk",
+  "sha256": "744dd6c833439f24d30d94426b42efea5aabc515f85e40c0e82a9189ef8b88cb"
 }

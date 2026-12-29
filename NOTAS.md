@@ -2,6 +2,9 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga. "Só na edição com IA" marca o que a edição normal não tem.
 
+## 1.22
+- Só na edição com IA: a IA pode compartilhar uma coleção com a família. tv_watchlist ganhou a ação share, que devolve o link para enviar.
+
 ## 1.21
 - Lista da família: em Coleções > Mais > Compartilhar com a família, um link faz a mesma coleção aparecer nos outros celulares. Títulos, ordem, aplicativo e observações mudam para todos.
 - Ao marcar visto ou pulado numa lista da família, a pessoa escolhe: Só para mim ou Para todos. "Vendo" é sempre só da pessoa.
