@@ -1,7 +1,7 @@
 {
-  "code": 14,
-  "name": "1.13-ia",
-  "notes": "Edição com acesso por IA, agora separada da edição da família.",
-  "file": "ControleTV-1.13-ia.apk",
-  "sha256": "bf27a36e48dfa91d0997bfc96de352c53ee3f839b9219e60a05d5aa5567c7f77"
+  "code": 15,
+  "name": "1.14-ia",
+  "notes": "Corrige a janela de permissão que aparecia várias vezes na TV: agora abre uma só, e a permissão fica guardada.",
+  "file": "ControleTV-1.14-ia.apk",
+  "sha256": "9caf8925fd5ad3ccb53918d6c27a0bdee01794ca420457c7d11686f7678af842"
 }

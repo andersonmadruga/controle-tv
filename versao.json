@@ -1,7 +1,7 @@
 {
-  "code": 14,
-  "name": "1.13",
-  "notes": "Edição normal, só com o controle. O acesso por IA agora fica em uma edição separada; quem usa deve instalar o ControleTV-IA.apk.",
-  "file": "ControleTV-1.13.apk",
-  "sha256": "c6c98073501b7d5fa6bdecbaf13c7bf21ba7c7b5624c0a42132cbbc42cc07885"
+  "code": 15,
+  "name": "1.14",
+  "notes": "Corrige a janela de permissão que aparecia várias vezes na TV: agora abre uma só, e a permissão fica guardada.",
+  "file": "ControleTV-1.14.apk",
+  "sha256": "f2de9cc50739330d6cc44f9b6bb214f90928aa2117c595c5f7419599a85045cb"
 }
