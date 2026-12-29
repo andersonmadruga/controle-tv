@@ -1,7 +1,7 @@
 {
-  "code": 13,
-  "name": "1.12",
-  "notes": "Acesso por IA (opcional): em Configurar, item 8, crie um link e cole como conector em uma IA que aceite MCP, como o Claude, para ela usar o controle.",
-  "file": "ControleTV-1.12.apk",
-  "sha256": "dc04bbf66e9c4106da071b2dc60b84cbd0964ad57856031d3834ae067a7255b1"
+  "code": 14,
+  "name": "1.13",
+  "notes": "Edição normal, só com o controle. O acesso por IA agora fica em uma edição separada; quem usa deve instalar o ControleTV-IA.apk.",
+  "file": "ControleTV-1.13.apk",
+  "sha256": "c6c98073501b7d5fa6bdecbaf13c7bf21ba7c7b5624c0a42132cbbc42cc07885"
 }
