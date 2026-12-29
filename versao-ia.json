@@ -1,7 +1,7 @@
 {
-  "code": 18,
-  "name": "1.17-ia",
-  "notes": "Horário de silêncio com limite de volume todo dia, rotinas na tela inicial do celular e reconhecimento mais rápido dos apps da TV. Limite de volume para as IAs.",
-  "file": "ControleTV-1.17-ia.apk",
-  "sha256": "21ad6f075e1b57ea6fcf68eb541abfc3749cb9feb5439d5da40d5edc003c3aa0"
+  "code": 19,
+  "name": "1.18-ia",
+  "notes": "Nova tela Programação: títulos para ver, separados por app, e agenda com canal, app ou rotina na hora marcada. As IAs podem montar as listas, e o acesso por IA dorme sozinho para poupar o celular.",
+  "file": "ControleTV-1.18-ia.apk",
+  "sha256": "e8954ea75a566babf5e02fec5adfa4cf39fb82d80ea3cedee148e8e9a163d6e5"
 }

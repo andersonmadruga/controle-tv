@@ -1,7 +1,7 @@
 {
-  "code": 18,
-  "name": "1.17",
-  "notes": "Horário de silêncio com limite de volume todo dia, rotinas na tela inicial do celular e reconhecimento mais rápido dos apps da TV.",
-  "file": "ControleTV-1.17.apk",
-  "sha256": "c2220b126b14ae58b39df66a76d9887d0d3d395def19bd204e4f167701ee940b"
+  "code": 19,
+  "name": "1.18",
+  "notes": "Nova tela Programação: títulos para ver, separados por app, e agenda com canal, app ou rotina na hora marcada.",
+  "file": "ControleTV-1.18.apk",
+  "sha256": "18e645db705de7ff6d121dec2c06f2ab80902a8a8d56a3370587ac12d312ec66"
 }
