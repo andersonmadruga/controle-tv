@@ -1,7 +1,7 @@
 {
-  "code": 20,
-  "name": "1.19",
-  "notes": "Programação agora por coleções, aplicativo ou estado: maratonas na ordem certa, com progresso e botão Abrir o próximo. Sua lista atual é mantida.",
-  "file": "ControleTV-1.19.apk",
-  "sha256": "ae257c34c5cd7fa67879298639ab737a0f1bfcce005e3e3ae08b883b15539f29"
+  "code": 21,
+  "name": "1.20",
+  "notes": "Seta para voltar sempre visível no topo das configurações e das listas compridas.",
+  "file": "ControleTV-1.20.apk",
+  "sha256": "4b8467ed150a446d1c616b37ffe92e347b3122fb35eabf61f3e4fd24eaac799d"
 }

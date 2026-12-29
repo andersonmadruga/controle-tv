@@ -1,7 +1,7 @@
 {
-  "code": 20,
-  "name": "1.19-ia",
-  "notes": "Programação agora por coleções, aplicativo ou estado: maratonas na ordem certa, com progresso e botão Abrir o próximo. Sua lista atual é mantida. As IAs também montam coleções e sabem onde você parou.",
-  "file": "ControleTV-1.19-ia.apk",
-  "sha256": "4671b3e5e360c98e5fef042fb2c2cf0572ff0c2f68c9ad6261d8bc6b20f4ad5f"
+  "code": 21,
+  "name": "1.20-ia",
+  "notes": "Seta para voltar sempre visível no topo das configurações e das listas compridas.",
+  "file": "ControleTV-1.20-ia.apk",
+  "sha256": "4f1edf3596f71d95369222424bac808e3dd7d6264786ce9f3cd3a3b43a477dfe"
 }
