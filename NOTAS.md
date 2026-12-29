@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga. "Só na edição com IA" marca o que a edição normal não tem.
 
+## 1.23
+- Filmes e vídeos do jw.org abrem direto no player da TV, em até 720p, ao tocar no título. Basta colar o link do vídeo em Mais > Editar. No jw.org, use Compartilhar para copiar o link.
+- Links de arquivos .mp4 também abrem no player da TV.
+- Netflix com link do título: o app pede o título exato, mas algumas TVs só abrem o aplicativo.
+- Nos outros aplicativos, Mais > Copiar o nome ajuda na busca.
+- Só na edição com IA: tv_open_link e tv_watchlist aceitam links de vídeos do jw.org.
+- Se a TV recusar o vídeo direto, o app avisa e tenta pelo navegador.
+
 ## 1.22
 - Só na edição com IA: a IA pode compartilhar uma coleção com a família. tv_watchlist ganhou a ação share, que devolve o link para enviar.
 

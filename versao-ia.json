@@ -1,7 +1,7 @@
 {
-  "code": 23,
-  "name": "1.22-ia",
-  "notes": "As IAs podem compartilhar suas coleções com a família: peça, e elas devolvem o link para enviar.",
-  "file": "ControleTV-1.22-ia.apk",
-  "sha256": "744dd6c833439f24d30d94426b42efea5aabc515f85e40c0e82a9189ef8b88cb"
+  "code": 24,
+  "name": "1.23-ia",
+  "notes": "Filmes do jw.org com link abrem direto no player da TV ao tocar no título. As IAs também podem abrir e guardar esses links.",
+  "file": "ControleTV-1.23-ia.apk",
+  "sha256": "242e18753cfc8a58d8b2742be17cd933e63d87451f8f5c0f7abecd309edc9379"
 }
