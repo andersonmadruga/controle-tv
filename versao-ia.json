@@ -1,7 +1,7 @@
 {
-  "code": 17,
-  "name": "1.16-ia",
-  "notes": "A IA descobre mais rápido o que está na tela, sem sobrecarregar a TV.",
-  "file": "ControleTV-1.16-ia.apk",
-  "sha256": "cdcb560cba8dd499979516aa42df39c0482dcadbe0925344c2f74e3e87d8d626"
+  "code": 18,
+  "name": "1.17-ia",
+  "notes": "Horário de silêncio com limite de volume todo dia, rotinas na tela inicial do celular e reconhecimento mais rápido dos apps da TV. Limite de volume para as IAs.",
+  "file": "ControleTV-1.17-ia.apk",
+  "sha256": "21ad6f075e1b57ea6fcf68eb541abfc3749cb9feb5439d5da40d5edc003c3aa0"
 }

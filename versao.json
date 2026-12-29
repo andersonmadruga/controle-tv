@@ -1,7 +1,7 @@
 {
-  "code": 16,
-  "name": "1.15",
-  "notes": "Volume exato, modo noite com limite de som, rotinas em um toque e vídeos do YouTube abrindo direto no app da TV.",
-  "file": "ControleTV-1.15.apk",
-  "sha256": "ae3da166aeafeac5b4ac85f2af2c665f32b3bd19b1d6ea12545226ca5ec6bcaa"
+  "code": 18,
+  "name": "1.17",
+  "notes": "Horário de silêncio com limite de volume todo dia, rotinas na tela inicial do celular e reconhecimento mais rápido dos apps da TV.",
+  "file": "ControleTV-1.17.apk",
+  "sha256": "c2220b126b14ae58b39df66a76d9887d0d3d395def19bd204e4f167701ee940b"
 }
