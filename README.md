@@ -13,4 +13,6 @@ Permite que uma IA com suporte a conectores MCP use o controle: [baixar a ediç�
 Ela fica ativa em segundo plano para receber os pedidos, e por isso o Play Protect pode mostrar um aviso ao instalar.
 Se você não vai usar IA, fique com a edição normal.
 
+## [O que mudou em cada versão](NOTAS.md)
+
 Projeto pessoal, sem vínculo com a Samsung.

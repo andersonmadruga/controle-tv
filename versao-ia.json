@@ -1,7 +1,7 @@
 {
-  "code": 21,
-  "name": "1.20-ia",
-  "notes": "Seta para voltar sempre visível no topo das configurações e das listas compridas.",
-  "file": "ControleTV-1.20-ia.apk",
-  "sha256": "4f1edf3596f71d95369222424bac808e3dd7d6264786ce9f3cd3a3b43a477dfe"
+  "code": 22,
+  "name": "1.21-ia",
+  "notes": "Lista da família, com visto só para você ou para todos. Pergunta se terminou de ver, maratona na agenda, duração dos títulos, cópia das listas em arquivo e notas da versão. As IAs também consultam as notas.",
+  "file": "ControleTV-1.21-ia.apk",
+  "sha256": "3a0b1bc53ded3ad0609c1d92a7bdf310544d761705bd7f9d6621b07d704c544e"
 }

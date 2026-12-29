@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Lista da família no Controle TV</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #101318; color: #fff; font: 18px/1.5 system-ui, sans-serif; text-align: center; }
+  main { padding: 24px; max-width: 420px; }
+  a { display: block; margin: 24px 0; padding: 20px; border-radius: 16px; background: #2f6fe4; color: #fff; font-weight: 600; font-size: 20px; text-decoration: none; }
+  a.plain { display: inline; margin: 0; padding: 0; background: none; color: #7fb0ff; font-size: inherit; }
+  p { color: #b4bccb; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Lista da família</h1>
+  <div id="ok" hidden>
+    <p>Alguém da família compartilhou uma lista de filmes e séries com você.</p>
+    <a id="open">Abrir no Controle TV</a>
+    <p>Nada aconteceu? <a class="plain" href="https://github.com/andersonmadruga/controle-tv">Instale ou atualize o app</a> (versão 1.21 ou mais nova) e toque de novo no link.</p>
+  </div>
+  <p id="bad">Este link está incompleto. Peça outro para quem enviou.</p>
+</main>
+<script>
+  // O código da lista vem depois do #, então não é enviado a este site
+  const code = location.hash.slice(1);
+  if (/^[A-Za-z0-9_-]{43}$/.test(code)) {
+    document.getElementById("open").href = "intent://lista?c=" + code + "#Intent;scheme=controletv;package=br.com.madruga.controletv;end";
+    document.getElementById("ok").hidden = false;
+    document.getElementById("bad").hidden = true;
+  }
+</script>
+</body>
+</html>
