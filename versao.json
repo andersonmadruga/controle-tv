@@ -1,7 +1,7 @@
 {
-  "code": 24,
-  "name": "1.23",
-  "notes": "Filmes do jw.org com link abrem direto no player da TV ao tocar no título.",
-  "file": "ControleTV-1.23.apk",
-  "sha256": "6e315b74717f7ec9e2ebfcff1cf6e817db330223f2a5cdab7d68f18d6ea87a0f"
+  "code": 26,
+  "name": "1.25",
+  "notes": "Ao abrir Netflix, YouTube e outros, o app pode entrar sozinho no seu perfil. Veja em Configurar, Perfis nos aplicativos.",
+  "file": "ControleTV-1.25.apk",
+  "sha256": "b08feffcda180710ae9d14de1886aae7e0e858a98248f2244b68cb3cb605561a"
 }

@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga. "Só na edição com IA" marca o que a edição normal não tem.
 
+## 1.25
+- Perfil nos aplicativos: ao abrir Netflix, YouTube e outros, o app pode escolher o perfil da pessoa na TV. Em Configurar > Perfis nos aplicativos, ou segurando o atalho, informe a posição do perfil. Cada celular guarda o seu.
+- A TV não informa o que está na tela. O app espera alguns segundos e aperta as teclas até a posição informada. Se alguém usar o controle durante a espera, ele para.
+- Se o app já estava aberto por trás, ele não aperta nada, a não ser que a pessoa marque essa opção. Perfil com senha continua pedindo a senha.
+- Só na edição com IA: tv_open já entra no perfil configurado. A função nova tv_profile guarda a posição do perfil ou entra nele quando a escolha já está na tela.
+
 ## 1.24
 - Só na edição com IA: cada IA pode ter o próprio volume máximo. Fica em Configurar, item 8, Volume. Sem limite próprio, vale o geral. Só a pessoa muda esses limites; as IAs não conseguem.
 
