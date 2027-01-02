@@ -1,7 +1,7 @@
 {
-  "code": 26,
-  "name": "1.25",
-  "notes": "Ao abrir Netflix, YouTube e outros, o app pode entrar sozinho no seu perfil. Veja em Configurar, Perfis nos aplicativos.",
-  "file": "ControleTV-1.25.apk",
-  "sha256": "b08feffcda180710ae9d14de1886aae7e0e858a98248f2244b68cb3cb605561a"
+  "code": 27,
+  "name": "1.26",
+  "notes": "Novo widget com setas e OK, além do simples. Instruções dos perfis no Tour e em Configurar, Perfis nos aplicativos.",
+  "file": "ControleTV-1.26.apk",
+  "sha256": "49fdfdd48625760d5ccc4964b4098196e121fc83f189b5353b1ef98782168c4a"
 }

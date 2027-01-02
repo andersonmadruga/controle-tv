@@ -2,6 +2,11 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga. "Só na edição com IA" marca o que a edição normal não tem.
 
+## 1.26
+- Dois widgets para a tela inicial: o simples, que já existia, e um com os mesmos botões e, embaixo, as setas e o OK. Em Configurar > Ligar sem abrir o app > Widget, a pessoa escolhe. Quem já tem o simples não precisa fazer nada.
+- As teclas do widget respondem mais rápido em sequência: a conexão com a TV fica aberta por alguns segundos.
+- Instruções dos perfis dentro do app: no Tour e em Configurar > Perfis nos aplicativos > Como funciona.
+
 ## 1.25
 - Perfil nos aplicativos: ao abrir Netflix, YouTube e outros, o app pode escolher o perfil da pessoa na TV. Em Configurar > Perfis nos aplicativos, ou segurando o atalho, informe a posição do perfil. Cada celular guarda o seu.
 - A TV não informa o que está na tela. O app espera alguns segundos e aperta as teclas até a posição informada. Se alguém usar o controle durante a espera, ele para.
