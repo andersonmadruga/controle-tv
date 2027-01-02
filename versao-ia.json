@@ -1,7 +1,7 @@
 {
-  "code": 24,
-  "name": "1.23-ia",
-  "notes": "Filmes do jw.org com link abrem direto no player da TV ao tocar no título. As IAs também podem abrir e guardar esses links.",
-  "file": "ControleTV-1.23-ia.apk",
-  "sha256": "242e18753cfc8a58d8b2742be17cd933e63d87451f8f5c0f7abecd309edc9379"
+  "code": 25,
+  "name": "1.24-ia",
+  "notes": "Cada IA pode ter o próprio volume máximo: Configurar, item 8, Volume.",
+  "file": "ControleTV-1.24-ia.apk",
+  "sha256": "ef9132183b56541d6402da71883744f70f386abcc8d8369ae9f37a2898003aa3"
 }

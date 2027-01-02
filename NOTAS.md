@@ -2,6 +2,9 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga. "Só na edição com IA" marca o que a edição normal não tem.
 
+## 1.24
+- Só na edição com IA: cada IA pode ter o próprio volume máximo. Fica em Configurar, item 8, Volume. Sem limite próprio, vale o geral. Só a pessoa muda esses limites; as IAs não conseguem.
+
 ## 1.23
 - Filmes e vídeos do jw.org abrem direto no player da TV, em até 720p, ao tocar no título. Basta colar o link do vídeo em Mais > Editar. No jw.org, use Compartilhar para copiar o link.
 - Links de arquivos .mp4 também abrem no player da TV.
